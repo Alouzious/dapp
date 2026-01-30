@@ -1,0 +1,92 @@
+.transaction-status-container {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+  color: white;
+  animation: slideInUp 0.5s ease-out;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.transaction-status-container h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  animation: bounce 1s ease;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.transaction-info {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-info p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.transaction-info strong {
+  color: #fa709a;
+  font-weight: 600;
+}
+
+.tx-hash {
+  word-break: break-all;
+  font-size: 0.8rem;
+  color: #666;
+  font-family: 'Courier New', monospace;
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.explorer-link {
+  display: block;
+  text-align: center;
+  padding: 14px 24px;
+  background: white;
+  color: #fa709a;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 15px;
+}
+
+.explorer-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+  background: #fff5f8;
+}
+
+.explorer-link:active {
+  transform: translateY(0);
+}
